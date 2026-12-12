@@ -6,18 +6,4 @@ Welcome to my collection of solutions for the [Advent of Code](https://adventofc
 
 Here's a summary of my progress for each year's Advent of Code challenges.
 
-
-| Year  | Stars | Progress |
-| ----- |------ | -------- |
-| 2015  |    28 | ⭐⭐⭐⭐⭐      |
-| 2016  |    43 | ⭐⭐⭐⭐⭐⭐⭐⭐   |
-| 2017  |     9 | ⭐          |
-| 2018  |     0 |            |
-| 2019  |    29 | ⭐⭐⭐⭐⭐      |
-| 2020  |    13 | ⭐⭐         |
-| 2021  |    44 | ⭐⭐⭐⭐⭐⭐⭐⭐   |
-| 2022  |    32 | ⭐⭐⭐⭐⭐⭐     |
-| 2023  |    26 | ⭐⭐⭐⭐⭐      |
-| 2024  |    12 | ⭐⭐         |
-| Total |   236 | ⭐⭐⭐⭐       |
-
+![Stars](/utils/stars.svg)

@@ -1,0 +1,1158 @@
+[
+  {
+    "year": "2015",
+    "days": [
+      {
+        "day": 25,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 23,
+        "state": "solved"
+      },
+      {
+        "day": 22,
+        "state": "unsolved"
+      },
+      {
+        "day": 21,
+        "state": "unsolved"
+      },
+      {
+        "day": 20,
+        "state": "unsolved"
+      },
+      {
+        "day": 19,
+        "state": "unsolved"
+      },
+      {
+        "day": 18,
+        "state": "unsolved"
+      },
+      {
+        "day": 17,
+        "state": "unsolved"
+      },
+      {
+        "day": 16,
+        "state": "solved"
+      },
+      {
+        "day": 15,
+        "state": "unsolved"
+      },
+      {
+        "day": 14,
+        "state": "unsolved"
+      },
+      {
+        "day": 13,
+        "state": "unsolved"
+      },
+      {
+        "day": 12,
+        "state": "solved"
+      },
+      {
+        "day": 11,
+        "state": "solved"
+      },
+      {
+        "day": 10,
+        "state": "solved"
+      },
+      {
+        "day": 9,
+        "state": "solved"
+      },
+      {
+        "day": 8,
+        "state": "solved"
+      },
+      {
+        "day": 7,
+        "state": "solved"
+      },
+      {
+        "day": 6,
+        "state": "solved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 1,
+        "state": "solved"
+      }
+    ]
+  },
+  {
+    "year": "2016",
+    "days": [
+      {
+        "day": 25,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 23,
+        "state": "solved"
+      },
+      {
+        "day": 22,
+        "state": "half"
+      },
+      {
+        "day": 21,
+        "state": "solved"
+      },
+      {
+        "day": 20,
+        "state": "solved"
+      },
+      {
+        "day": 19,
+        "state": "solved"
+      },
+      {
+        "day": 18,
+        "state": "solved"
+      },
+      {
+        "day": 17,
+        "state": "solved"
+      },
+      {
+        "day": 16,
+        "state": "solved"
+      },
+      {
+        "day": 15,
+        "state": "solved"
+      },
+      {
+        "day": 14,
+        "state": "solved"
+      },
+      {
+        "day": 13,
+        "state": "solved"
+      },
+      {
+        "day": 12,
+        "state": "solved"
+      },
+      {
+        "day": 11,
+        "state": "unsolved"
+      },
+      {
+        "day": 10,
+        "state": "solved"
+      },
+      {
+        "day": 9,
+        "state": "solved"
+      },
+      {
+        "day": 8,
+        "state": "solved"
+      },
+      {
+        "day": 7,
+        "state": "solved"
+      },
+      {
+        "day": 6,
+        "state": "solved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 1,
+        "state": "solved"
+      }
+    ]
+  },
+  {
+    "year": "2017",
+    "days": [
+      {
+        "day": 25,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 23,
+        "state": "unsolved"
+      },
+      {
+        "day": 22,
+        "state": "unsolved"
+      },
+      {
+        "day": 21,
+        "state": "unsolved"
+      },
+      {
+        "day": 20,
+        "state": "unsolved"
+      },
+      {
+        "day": 19,
+        "state": "unsolved"
+      },
+      {
+        "day": 18,
+        "state": "unsolved"
+      },
+      {
+        "day": 17,
+        "state": "unsolved"
+      },
+      {
+        "day": 16,
+        "state": "unsolved"
+      },
+      {
+        "day": 15,
+        "state": "unsolved"
+      },
+      {
+        "day": 14,
+        "state": "unsolved"
+      },
+      {
+        "day": 13,
+        "state": "unsolved"
+      },
+      {
+        "day": 12,
+        "state": "unsolved"
+      },
+      {
+        "day": 11,
+        "state": "unsolved"
+      },
+      {
+        "day": 10,
+        "state": "unsolved"
+      },
+      {
+        "day": 9,
+        "state": "unsolved"
+      },
+      {
+        "day": 8,
+        "state": "unsolved"
+      },
+      {
+        "day": 7,
+        "state": "unsolved"
+      },
+      {
+        "day": 6,
+        "state": "unsolved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "half"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 1,
+        "state": "solved"
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "days": [
+      {
+        "day": 25,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 23,
+        "state": "unsolved"
+      },
+      {
+        "day": 22,
+        "state": "unsolved"
+      },
+      {
+        "day": 21,
+        "state": "unsolved"
+      },
+      {
+        "day": 20,
+        "state": "unsolved"
+      },
+      {
+        "day": 19,
+        "state": "unsolved"
+      },
+      {
+        "day": 18,
+        "state": "unsolved"
+      },
+      {
+        "day": 17,
+        "state": "unsolved"
+      },
+      {
+        "day": 16,
+        "state": "unsolved"
+      },
+      {
+        "day": 15,
+        "state": "unsolved"
+      },
+      {
+        "day": 14,
+        "state": "unsolved"
+      },
+      {
+        "day": 13,
+        "state": "unsolved"
+      },
+      {
+        "day": 12,
+        "state": "unsolved"
+      },
+      {
+        "day": 11,
+        "state": "unsolved"
+      },
+      {
+        "day": 10,
+        "state": "unsolved"
+      },
+      {
+        "day": 9,
+        "state": "unsolved"
+      },
+      {
+        "day": 8,
+        "state": "unsolved"
+      },
+      {
+        "day": 7,
+        "state": "unsolved"
+      },
+      {
+        "day": 6,
+        "state": "unsolved"
+      },
+      {
+        "day": 5,
+        "state": "unsolved"
+      },
+      {
+        "day": 4,
+        "state": "unsolved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 1,
+        "state": "solved"
+      }
+    ]
+  },
+  {
+    "year": "2019",
+    "days": [
+      {
+        "day": 25,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 23,
+        "state": "unsolved"
+      },
+      {
+        "day": 22,
+        "state": "unsolved"
+      },
+      {
+        "day": 21,
+        "state": "unsolved"
+      },
+      {
+        "day": 20,
+        "state": "unsolved"
+      },
+      {
+        "day": 19,
+        "state": "unsolved"
+      },
+      {
+        "day": 18,
+        "state": "unsolved"
+      },
+      {
+        "day": 17,
+        "state": "half"
+      },
+      {
+        "day": 16,
+        "state": "unsolved"
+      },
+      {
+        "day": 15,
+        "state": "solved"
+      },
+      {
+        "day": 14,
+        "state": "unsolved"
+      },
+      {
+        "day": 13,
+        "state": "solved"
+      },
+      {
+        "day": 12,
+        "state": "solved"
+      },
+      {
+        "day": 11,
+        "state": "solved"
+      },
+      {
+        "day": 10,
+        "state": "solved"
+      },
+      {
+        "day": 9,
+        "state": "solved"
+      },
+      {
+        "day": 8,
+        "state": "solved"
+      },
+      {
+        "day": 7,
+        "state": "solved"
+      },
+      {
+        "day": 6,
+        "state": "solved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 1,
+        "state": "solved"
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "days": [
+      {
+        "day": 1,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 6,
+        "state": "solved"
+      },
+      {
+        "day": 7,
+        "state": "half"
+      },
+      {
+        "day": 8,
+        "state": "unsolved"
+      },
+      {
+        "day": 17,
+        "state": "unsolved"
+      },
+      {
+        "day": 9,
+        "state": "unsolved"
+      },
+      {
+        "day": 16,
+        "state": "unsolved"
+      },
+      {
+        "day": 18,
+        "state": "unsolved"
+      },
+      {
+        "day": 15,
+        "state": "unsolved"
+      },
+      {
+        "day": 19,
+        "state": "unsolved"
+      },
+      {
+        "day": 10,
+        "state": "unsolved"
+      },
+      {
+        "day": 14,
+        "state": "unsolved"
+      },
+      {
+        "day": 20,
+        "state": "unsolved"
+      },
+      {
+        "day": 11,
+        "state": "unsolved"
+      },
+      {
+        "day": 13,
+        "state": "unsolved"
+      },
+      {
+        "day": 21,
+        "state": "unsolved"
+      },
+      {
+        "day": 12,
+        "state": "unsolved"
+      },
+      {
+        "day": 22,
+        "state": "unsolved"
+      },
+      {
+        "day": 23,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 25,
+        "state": "unsolved"
+      }
+    ]
+  },
+  {
+    "year": "2021",
+    "days": [
+      {
+        "day": 1,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 6,
+        "state": "solved"
+      },
+      {
+        "day": 7,
+        "state": "solved"
+      },
+      {
+        "day": 8,
+        "state": "solved"
+      },
+      {
+        "day": 9,
+        "state": "solved"
+      },
+      {
+        "day": 10,
+        "state": "solved"
+      },
+      {
+        "day": 11,
+        "state": "solved"
+      },
+      {
+        "day": 12,
+        "state": "solved"
+      },
+      {
+        "day": 13,
+        "state": "solved"
+      },
+      {
+        "day": 14,
+        "state": "solved"
+      },
+      {
+        "day": 15,
+        "state": "solved"
+      },
+      {
+        "day": 16,
+        "state": "solved"
+      },
+      {
+        "day": 17,
+        "state": "solved"
+      },
+      {
+        "day": 18,
+        "state": "solved"
+      },
+      {
+        "day": 19,
+        "state": "unsolved"
+      },
+      {
+        "day": 20,
+        "state": "solved"
+      },
+      {
+        "day": 21,
+        "state": "solved"
+      },
+      {
+        "day": 22,
+        "state": "solved"
+      },
+      {
+        "day": 23,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "solved"
+      },
+      {
+        "day": 25,
+        "state": "unsolved"
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "days": [
+      {
+        "day": 25,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 23,
+        "state": "unsolved"
+      },
+      {
+        "day": 22,
+        "state": "unsolved"
+      },
+      {
+        "day": 21,
+        "state": "unsolved"
+      },
+      {
+        "day": 20,
+        "state": "unsolved"
+      },
+      {
+        "day": 19,
+        "state": "unsolved"
+      },
+      {
+        "day": 18,
+        "state": "half"
+      },
+      {
+        "day": 17,
+        "state": "unsolved"
+      },
+      {
+        "day": 16,
+        "state": "half"
+      },
+      {
+        "day": 15,
+        "state": "solved"
+      },
+      {
+        "day": 14,
+        "state": "solved"
+      },
+      {
+        "day": 13,
+        "state": "solved"
+      },
+      {
+        "day": 12,
+        "state": "solved"
+      },
+      {
+        "day": 11,
+        "state": "solved"
+      },
+      {
+        "day": 10,
+        "state": "solved"
+      },
+      {
+        "day": 9,
+        "state": "solved"
+      },
+      {
+        "day": 8,
+        "state": "solved"
+      },
+      {
+        "day": 7,
+        "state": "solved"
+      },
+      {
+        "day": 6,
+        "state": "solved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 1,
+        "state": "solved"
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "days": [
+      {
+        "day": 14,
+        "state": "unsolved"
+      },
+      {
+        "day": 15,
+        "state": "solved"
+      },
+      {
+        "day": 16,
+        "state": "unsolved"
+      },
+      {
+        "day": 13,
+        "state": "unsolved"
+      },
+      {
+        "day": 17,
+        "state": "unsolved"
+      },
+      {
+        "day": 12,
+        "state": "half"
+      },
+      {
+        "day": 18,
+        "state": "unsolved"
+      },
+      {
+        "day": 11,
+        "state": "solved"
+      },
+      {
+        "day": 10,
+        "state": "half"
+      },
+      {
+        "day": 19,
+        "state": "solved"
+      },
+      {
+        "day": 9,
+        "state": "solved"
+      },
+      {
+        "day": 8,
+        "state": "solved"
+      },
+      {
+        "day": 20,
+        "state": "unsolved"
+      },
+      {
+        "day": 7,
+        "state": "solved"
+      },
+      {
+        "day": 6,
+        "state": "solved"
+      },
+      {
+        "day": 21,
+        "state": "unsolved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 22,
+        "state": "unsolved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 23,
+        "state": "unsolved"
+      },
+      {
+        "day": 25,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 1,
+        "state": "solved"
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "days": [
+      {
+        "day": 1,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 6,
+        "state": "solved"
+      },
+      {
+        "day": 7,
+        "state": "solved"
+      },
+      {
+        "day": 8,
+        "state": "solved"
+      },
+      {
+        "day": 9,
+        "state": "solved"
+      },
+      {
+        "day": 10,
+        "state": "solved"
+      },
+      {
+        "day": 11,
+        "state": "solved"
+      },
+      {
+        "day": 12,
+        "state": "unsolved"
+      },
+      {
+        "day": 13,
+        "state": "unsolved"
+      },
+      {
+        "day": 14,
+        "state": "unsolved"
+      },
+      {
+        "day": 15,
+        "state": "unsolved"
+      },
+      {
+        "day": 16,
+        "state": "unsolved"
+      },
+      {
+        "day": 17,
+        "state": "unsolved"
+      },
+      {
+        "day": 18,
+        "state": "unsolved"
+      },
+      {
+        "day": 19,
+        "state": "unsolved"
+      },
+      {
+        "day": 20,
+        "state": "unsolved"
+      },
+      {
+        "day": 21,
+        "state": "unsolved"
+      },
+      {
+        "day": 22,
+        "state": "unsolved"
+      },
+      {
+        "day": 23,
+        "state": "unsolved"
+      },
+      {
+        "day": 24,
+        "state": "unsolved"
+      },
+      {
+        "day": 25,
+        "state": "unsolved"
+      }
+    ]
+  },
+  {
+    "year": "2025",
+    "days": [
+      {
+        "day": 1,
+        "state": "solved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 3,
+        "state": "solved"
+      },
+      {
+        "day": 4,
+        "state": "solved"
+      },
+      {
+        "day": 5,
+        "state": "half"
+      },
+      {
+        "day": 6,
+        "state": "unsolved"
+      },
+      {
+        "day": 7,
+        "state": "unsolved"
+      },
+      {
+        "day": 8,
+        "state": "unsolved"
+      },
+      {
+        "day": 9,
+        "state": "unsolved"
+      },
+      {
+        "day": 10,
+        "state": "unsolved"
+      },
+      {
+        "day": 11,
+        "state": "unsolved"
+      },
+      {
+        "day": 12,
+        "state": "unsolved"
+      }
+    ]
+  },
+  {
+    "year": "2026",
+    "days": [
+      {
+        "day": 1,
+        "state": "solved"
+      },
+      {
+        "day": 12,
+        "state": "unsolved"
+      },
+      {
+        "day": 2,
+        "state": "solved"
+      },
+      {
+        "day": 11,
+        "state": "unsolved"
+      },
+      {
+        "day": 3,
+        "state": "unsolved"
+      },
+      {
+        "day": 10,
+        "state": "unsolved"
+      },
+      {
+        "day": 4,
+        "state": "unsolved"
+      },
+      {
+        "day": 9,
+        "state": "unsolved"
+      },
+      {
+        "day": 5,
+        "state": "solved"
+      },
+      {
+        "day": 8,
+        "state": "half"
+      },
+      {
+        "day": 6,
+        "state": "unsolved"
+      },
+      {
+        "day": 7,
+        "state": "unsolved"
+      }
+    ]
+  }
+]

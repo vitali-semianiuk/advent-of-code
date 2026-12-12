@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="337" viewBox="0 0 666 337">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#16162e"/>
+<stop offset="1" stop-color="#0b0b1c"/>
+</linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff27a"/>
+<stop offset="1" stop-color="#ffb800"/>
+</linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e6e6ee"/>
+<stop offset="1" stop-color="#9a9aaa"/>
+</linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+<feGaussianBlur stdDeviation="1.6" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<polygon id="star" points="9.0,1.5 10.68,6.68 16.13,6.68 11.72,9.89 13.41,15.07 9.0,11.86 4.59,15.07 6.28,9.89 1.87,6.68 7.32,6.68" stroke-width="1.2" stroke-linejoin="round"/>
+</defs>
+
+<rect x="0.5" y="0.5" width="665" height="336" rx="12" fill="url(#bg)" stroke="#2a2a4a"/>
+<text x="14" y="34" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="bold" fill="#00cc00">Advent of Code</text>
+<text x="652" y="34" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="bold" fill="#ffd700">★ 268<tspan fill="#5c5c7a"> / 548</tspan></text>
+<line x1="14" y1="50" x2="652" y2="50" stroke="#2a2a4a"/>
+<text x="69.0" y="69" text-anchor="middle" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#5c5c7a">1</text>
+<text x="153.0" y="69" text-anchor="middle" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#5c5c7a">5</text>
+<text x="258.0" y="69" text-anchor="middle" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#5c5c7a">10</text>
+<text x="363.0" y="69" text-anchor="middle" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#5c5c7a">15</text>
+<text x="468.0" y="69" text-anchor="middle" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#5c5c7a">20</text>
+<text x="573.0" y="69" text-anchor="middle" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9" fill="#5c5c7a">25</text>
+<text x="14" y="88" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2026</text>
+<use href="#star" x="60" y="74" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="291" y="74" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="81" y="74" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="270" y="74" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="102" y="74" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="249" y="74" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="123" y="74" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="228" y="74" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="144" y="74" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="207" y="74" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="165" y="74" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="186" y="74" fill="#26263a" stroke="#333348"/>
+<text x="620" y="88" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">7</text>
+<text x="620" y="88" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/24</text>
+<text x="14" y="109" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2025</text>
+<use href="#star" x="60" y="95" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="95" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="95" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="95" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="144" y="95" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="165" y="95" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="186" y="95" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="207" y="95" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="228" y="95" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="249" y="95" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="270" y="95" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="291" y="95" fill="#26263a" stroke="#333348"/>
+<text x="620" y="109" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">9</text>
+<text x="620" y="109" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/24</text>
+<text x="14" y="130" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2024</text>
+<use href="#star" x="60" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="144" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="165" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="186" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="207" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="228" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="249" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="270" y="116" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="291" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="312" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="333" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="354" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="375" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="396" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="417" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="438" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="459" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="480" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="501" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="522" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="116" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="564" y="116" fill="#26263a" stroke="#333348"/>
+<text x="620" y="130" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">22</text>
+<text x="620" y="130" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="151" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2023</text>
+<use href="#star" x="333" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="354" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="375" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="312" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="396" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="291" y="137" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="417" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="270" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="249" y="137" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="438" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="228" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="207" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="459" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="186" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="165" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="480" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="144" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="501" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="123" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="522" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="564" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="137" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="102" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="60" y="137" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<text x="620" y="151" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">26</text>
+<text x="620" y="151" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="172" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2022</text>
+<use href="#star" x="564" y="158" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="158" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="522" y="158" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="501" y="158" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="480" y="158" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="459" y="158" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="438" y="158" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="417" y="158" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="396" y="158" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="375" y="158" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="354" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="333" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="312" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="291" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="270" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="249" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="228" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="207" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="186" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="165" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="144" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="60" y="158" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<text x="620" y="172" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">32</text>
+<text x="620" y="172" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="193" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2021</text>
+<use href="#star" x="60" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="144" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="165" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="186" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="207" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="228" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="249" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="270" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="291" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="312" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="333" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="354" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="375" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="396" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="417" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="438" y="179" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="459" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="480" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="501" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="522" y="179" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="179" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="564" y="179" fill="#26263a" stroke="#333348"/>
+<text x="620" y="193" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">44</text>
+<text x="620" y="193" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="214" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2020</text>
+<use href="#star" x="60" y="200" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="200" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="200" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="200" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="144" y="200" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="165" y="200" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="186" y="200" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="207" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="396" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="228" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="375" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="417" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="354" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="438" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="249" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="333" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="459" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="270" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="312" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="480" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="291" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="501" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="522" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="200" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="564" y="200" fill="#26263a" stroke="#333348"/>
+<text x="620" y="214" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">13</text>
+<text x="620" y="214" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="235" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2019</text>
+<use href="#star" x="564" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="522" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="501" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="480" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="459" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="438" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="417" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="396" y="221" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="375" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="354" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="333" y="221" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="312" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="291" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="270" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="249" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="228" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="207" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="186" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="165" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="144" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="60" y="221" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<text x="620" y="235" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">29</text>
+<text x="620" y="235" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="256" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2018</text>
+<use href="#star" x="564" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="522" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="501" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="480" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="459" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="438" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="417" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="396" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="375" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="354" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="333" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="312" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="291" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="270" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="249" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="228" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="207" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="186" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="165" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="144" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="123" y="242" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="102" y="242" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="242" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="60" y="242" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<text x="620" y="256" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">6</text>
+<text x="620" y="256" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="277" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2017</text>
+<use href="#star" x="564" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="522" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="501" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="480" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="459" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="438" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="417" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="396" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="375" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="354" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="333" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="312" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="291" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="270" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="249" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="228" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="207" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="186" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="165" y="263" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="144" y="263" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="263" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="263" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="81" y="263" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="60" y="263" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<text x="620" y="277" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">9</text>
+<text x="620" y="277" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="298" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2016</text>
+<use href="#star" x="564" y="284" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="284" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="522" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="501" y="284" fill="url(#silver)" stroke="#c0c0c0"/>
+<use href="#star" x="480" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="459" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="438" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="417" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="396" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="375" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="354" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="333" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="312" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="291" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="270" y="284" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="249" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="228" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="207" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="186" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="165" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="144" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="60" y="284" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<text x="620" y="298" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">43</text>
+<text x="620" y="298" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+<text x="14" y="319" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#cccccc">2015</text>
+<use href="#star" x="564" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="543" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="522" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="501" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="480" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="459" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="438" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="417" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="396" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="375" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="354" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="333" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="312" y="305" fill="#26263a" stroke="#333348"/>
+<use href="#star" x="291" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="270" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="249" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="228" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="207" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="186" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="165" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="144" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="123" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="102" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="81" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<use href="#star" x="60" y="305" fill="url(#gold)" stroke="#ffd700" filter="url(#glow)"/>
+<text x="620" y="319" text-anchor="end" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#cccccc">28</text>
+<text x="620" y="319" font-family="'Source Code Pro', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#5c5c7a">/50</text>
+</svg>
