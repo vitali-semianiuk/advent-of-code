@@ -46,7 +46,7 @@ impl Iterator for Cpu {
                 Instruction::Noop => 2,
                 Instruction::AddX(_) => 1,
             };
-            if self.ip % 2 == 0 {
+            if self.ip.is_multiple_of(2) {
                 self.register += instr.process()
             }
 

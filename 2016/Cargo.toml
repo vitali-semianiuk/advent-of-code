@@ -7,3 +7,7 @@ edition = "2021"
 
 [dependencies]
 md5 = "0.7.0"
+
+# TODO: fix and remove exception
+[lints.clippy]
+needless_range_loop = "allow"

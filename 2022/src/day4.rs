@@ -43,7 +43,7 @@ fn solve_second_part(input: &str) -> usize {
             let (a, b) = l.split_once(',').unwrap();
             (Range::from(a), Range::from(b))
         })
-        .filter(|(a, b)| (a.begin <= b.end && b.begin <= a.end))
+        .filter(|(a, b)| a.begin <= b.end && b.begin <= a.end)
         .count()
 }
 

@@ -91,7 +91,7 @@ impl Monkey {
     }
 
     fn check(&self, value: u64) -> (u64, usize) {
-        if value % self.test == 0 {
+        if value.is_multiple_of(self.test) {
             (value, self.branch_true)
         } else {
             (value, self.branch_false)

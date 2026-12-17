@@ -133,7 +133,7 @@ impl Computer {
                     continue;
                 }
                 Instruction::JumpEven(r, n) => {
-                    if self.get_register(r) % 2 == 0 {
+                    if self.get_register(r).is_multiple_of(2) {
                         self.jump(*n);
                         continue;
                     }

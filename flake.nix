@@ -25,9 +25,11 @@
           packages = with pkgs; [
             nixpkgs-fmt
             git
-            (rust-bin.stable.latest.default.override {
-              extensions = [ "rust-src" "rust-analyzer" "clippy" "rustfmt" ];
+
+            ((rust-bin.fromRustupToolchainFile ./rust-toolchain.toml).override {
+              extensions = [ "rust-src" "rust-analyzer" ];
             })
+
           ];
         };
       });

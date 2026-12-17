@@ -11,7 +11,7 @@ impl Rule {
         let before = update.iter().position(|&i| i == self.before);
         let after = update.iter().position(|&i| i == self.after);
 
-        before.map_or(true, |before| after.map_or(true, |after| before < after))
+        before.map_or_else(|| true, |before| after.is_none_or(|after| before < after))
     }
 
     fn fix(&self, update: &mut [u32]) {

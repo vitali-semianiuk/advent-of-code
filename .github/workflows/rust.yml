@@ -22,6 +22,11 @@ jobs:
       with:
         submodules: true
         token: ${{ secrets.PAT_TOKEN }}
+    - uses: dtolnay/rust-toolchain@master
+      with:
+        toolchain: 1.100.1
+        components: clippy
+
     - name: Build
       run: cargo build --verbose
       working-directory: ${{ matrix.dir }}

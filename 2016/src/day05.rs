@@ -56,7 +56,7 @@ fn generate_passord(id: &str, len: usize) -> String {
 
 fn mine(key: &str, padding: usize, nonce: &mut u32) -> String {
     let whole_bytes = padding / 2;
-    let has_leftover = padding % 2 != 0;
+    let has_leftover = !padding.is_multiple_of(2);
     let mask = [0x00].repeat(whole_bytes);
 
     loop {

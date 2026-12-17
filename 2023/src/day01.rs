@@ -20,17 +20,17 @@ fn solve_second_part(input: &str) -> u32 {
 }
 
 fn parse_string(string: &str) -> u32 {
-    let digits = string.chars().filter(|ch| ch.is_numeric());
+    let mut digits = string.chars().filter(|ch| ch.is_numeric());
     let first = digits.clone().next().unwrap().to_digit(10).unwrap();
-    let last = digits.last().unwrap().to_digit(10).unwrap();
+    let last = digits.next_back().unwrap().to_digit(10).unwrap();
 
     first * 10 + last
 }
 
 fn parse_string_advanced(string: &str) -> u32 {
-    let digits = string.chars().filter(|ch| ch.is_numeric());
+    let mut digits = string.chars().filter(|ch| ch.is_numeric());
     let first_digit = digits.clone().next();
-    let last_digit = digits.last();
+    let last_digit = digits.next_back();
 
     let mut first = first_digit.map_or(0, |ch| ch.to_digit(10).unwrap());
     let mut last = last_digit.map_or(0, |ch| ch.to_digit(10).unwrap());

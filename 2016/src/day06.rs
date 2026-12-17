@@ -40,7 +40,7 @@ fn restore_string(attempts: &[&str], least: bool) -> String {
                 acc
             });
             let mut frequences = frequences.into_iter().collect::<Vec<_>>();
-            frequences.sort_by(|a, b| a.1.cmp(&b.1));
+            frequences.sort_by_key(|a| a.1);
             if !least {
                 frequences.reverse();
             }
