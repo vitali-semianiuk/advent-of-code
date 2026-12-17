@@ -10,12 +10,37 @@ env:
   CARGO_TERM_COLOR: always
 
 jobs:
-  build:
-
+  changes:
     runs-on: ubuntu-latest
+    outputs:
+      dirs: ${{ steps.diff.outputs.dirs }}
 
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0
+
+    - id: diff
+      env:
+        BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+      run: |
+        all="2015 2016 2017 2018 2019 2020 2022 2023 2024 2025 2026"
+        if ! files=$(git diff --name-only --no-renames "$BASE...HEAD") ||
+           grep -qE '^(\.github/|rust-toolchain\.toml$)' <<< "$files"; then
+          dirs=$all
+        else
+          dirs=$(for d in $all; do grep -qE "^$d(/|$)" <<< "$files" && echo "$d"; done || true)
+        fi
+        echo "dirs=$(jq -cn '$ARGS.positional' --args $dirs)" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: changes
+    if: needs.changes.outputs.dirs != '[]'
+    runs-on: ubuntu-latest
     strategy:
-      matrix: { dir: [ "2015", "2016", "2017", "2018", "2019", "2020", "2022", "2023", "2024" ] }
+      fail-fast: false
+      matrix:
+        dir: ${{ fromJSON(needs.changes.outputs.dirs) }}
 
     steps:
     - uses: actions/checkout@v4
